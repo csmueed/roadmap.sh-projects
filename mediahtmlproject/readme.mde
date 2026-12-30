@@ -1,0 +1,3 @@
+# Photo Showcase
+
+Unstyled semantic HTML practice page for the [roadmap.sh Photo Showcase project](https://roadmap.sh/projects/photo-showcase), built with `<header>`, `<main>`, `<footer>`, `<img>` dimensions, `<figure>`/`<figcaption>`, `alt=""` decorative media, and a `<video>` element[cite: 1].
