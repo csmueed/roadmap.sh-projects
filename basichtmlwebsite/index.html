@@ -13,88 +13,99 @@
     <meta property="og:image"
         content="https://miro.medium.com/v2/resize:fit:4800/format:webp/1*VQlYSaBUQocpC4dTGIkQTw.png" />
     <link rel="icon" href="./svg/visual-basic.svg" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <header>
-        <div>
-            <span><img src="./svg/visual-basic.svg" width="16px" alt="logo"></span>
-            <span>Abdul Mueed</span>
-        </div>
-        <nav>
-            <ul>
-                <li><a href="/index.html">Home</a></li>
-                <li><a href="./pages/projects.html">Projects</a></li>
-                <li><a href="./pages/articles.html">Articles</a></li>
-                <li><a href="./pages/contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-    <main>
-        <section id="sec-one">
-            <h1>Frontend Developer</h1>
-            <p>A Basic HTML Website for Practice</p>
-        </section>
-        <section id="sec-two">
-            <article id="art-one">
-                <h3>Projects</h3>
-                <ul>
-                    <li>HTML Only Projects</li>
-                    <li>HTML & CSS Projects</li>
-                    <li>HTML, CSS & JavaScript Projects</li>
-                    <li>Upcoming Projects</li>
+    <div class="grid-main">
+        <header>
+            <div class="head-info">
+                <img src="./svg/visual-basic.svg" alt="logo" width="16">
+                <div class="text">Abdul Mueed</div>
+            </div>
+            <nav>
+                <ul class="nav-items">
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./pages/projects.html">Projects</a></li>
+                    <li><a href="./pages/articles.html">Articles</a></li>
+                    <li><a href="./pages/contact.html">Contact</a></li>
                 </ul>
-            </article>
-            <article id="art-two">
-                <h3>Work Experience</h3>
-                <p>roadmap.sh</p>
-                <p>solve all frontend problems</p>
-                <p><a href="https://www.roadmap.sh">visit my roadmap.sh profile</a></p>
-            </article>
-            <article id="art-three">
-                <h3>
-                    Open Source Work
-                </h3>
-                <p>
-                    Contributed to over 200 Github repo and Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    Blanditiis quis vero omnis, ad laudantium quo?
-                </p>
-                <p>
-                    <a href="https://github.com/csmueed">visit my github profile</a>
-                </p>
-            </article>
-            <article id="art-four">
-                <h3>Education</h3>
-                <p>Student of the Virtual University of Pakistan for BSCS and learning Full Stack Ai Development and
-                    Lorem
-                    ipsum dolor sit amet consectetur adipisicing elit. Dicta, quae?</p>
-                <h4>Courses i took</h4>
-                <ul>
-                    <li>Introduction to Computing</li>
-                    <li>Programming Fundamentals</li>
-                    <li>Data Structures & Algorithms</li>
-                    <li>Operating Sytem</li>
-                    <li>Database Managment System</li>
-                </ul>
-            </article>
-        </section>
-        <section id="sec-three">
-            <h3>Reviews from my Teachers</h3>
-            <blockquote class="card">Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam laudantium
-                dolorum
-                dolore
-                inventore, earum consequatur odio architecto ad id voluptatibus!</blockquote>
-            <blockquote class="card">Lorem ipsum dolor sit amet consectetur adipisicing elit. Atque aliquid veniam
-                dolores ea
-                recusandae eaque.</blockquote>
-            <blockquote class="card">Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates nesciunt
-                laborum
-                aspernatur ratione maxime porro tempora corrupti.</blockquote>
-        </section>
-    </main>
-    <footer>
-        &copy; all rights reserved 2025.
-    </footer>
+            </nav>
+        </header>
+        <main class="main-body">
+            <section class="hero">
+                <h1>Full Stack AI Developer</h1>
+                <p>Hello, I am Mueed, a Full Stack JavaScript AI Developer, who is really passionate about Development
+                    and Artificial Intelligence.</p>
+            </section>
+            <div class="detailed-grid">
+                <section class="projects">
+                    <h2>Projects</h2>
+                    <ul>
+                        <li><a href="https://csmueed.github.io">HTML only Projects</a></li>
+                        <li><a href="https://csmueed.github.io">HTML/CSS Projects</a></li>
+                        <li><a href="https://csmueed.github.io">JavaScript Projects</a></li>
+                        <li><a href="https://csmueed.github.io">Frontend Projects</a></li>
+                        <li><a href="https://csmueed.github.io">Upcoming Projects</a></li>
+                    </ul>
+                </section>
+                <div class="combine-work-ops">
+                    <section class="work">
+                        <h2>Work Experience</h2>
+                        <h3>roadmap.sh</h3>
+                        <p>Solved all Frontend Projects and Problems.</p>
+                        <a href="https://www.roadmap.sh">visit roadmap.sh here</a>
+                    </section>
+                    <section class="opensource">
+                        <h2>OpenSource Work</h2>
+                        <p>contributed to the 50 open source projects and got a github star with 2000 github followers.
+                        </p>
+                        <a href="https://www.github.com/csmueed">visit my github here</a>
+                    </section>
+                </div>
+                <section class="education">
+                    <h2>Education</h2>
+                    <p>Graduated with the 3.70 CGPA from Virtual University of Pakistan in Bachelors in Science of
+                        Computer
+                        Science with Award.</p>
+                    <p>Courses i took in uni:</p>
+                    <ul>
+                        <li>Intro to Computing</li>
+                        <li>Programming Fundamentals</li>
+                        <li>Data Structures</li>
+                        <li>Algorithms</li>
+                        <li>Operating Sytem</li>
+                        <li>Database Management System</li>
+                        <li>Discrete Mathematics</li>
+                        <li>Calculus & Analytical Geometry</li>
+                    </ul>
+                </section>
+            </div>
+            <section class="reviews">
+                <h2>Reviews from My Teachers</h2>
+                <div class="cards">
+                    <div class="card">
+                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sint debitis sapiente, aperiam
+                            fugit molestias quidem eum odit ipsum aliquid provident?</p>
+                        <p>Prof. Ali Hasan, Assistant Professor</p>
+                    </div>
+                    <div class="card">
+                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sint debitis sapiente, aperiam
+                            fugit molestias quidem eum odit ipsum aliquid provident?</p>
+                        <p>Prof. Shazia Khan, Assistant Professor</p>
+                    </div>
+                    <div class="card">
+                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Sint debitis sapiente, aperiam
+                            fugit molestias quidem eum odit ipsum aliquid provident?</p>
+                        <p>Prof. Abdul Hameed, Assosiate Professor</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <p>&copy; All Rights Reserved 2027.</p>
+        </footer>
+    </div>
 </body>
 
 </html>

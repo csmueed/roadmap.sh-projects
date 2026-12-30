@@ -1,6 +1,6 @@
 # Basic HTML Website
 
-A simple, multi-page HTML-only website built to practice semantic HTML structure, navigation, forms, and SEO meta tags. No CSS styling is applied—the focus is strictly on layout and structure.
+A simple, multi-page HTML-CSS website built to practice semantic HTML structure, navigation, forms, CSS and SEO meta tags.
 
 Project reference: [roadmap.sh – Basic HTML Website](https://roadmap.sh/projects/basic-html-website)
 
@@ -15,6 +15,7 @@ Project reference: [roadmap.sh – Basic HTML Website](https://roadmap.sh/projec
 - Consistent navigation bar across multiple pages.
 - Basic SEO and Open Graph meta tags.
 - Foundation ready for future CSS styling.
+- CSS Concepts
 
 ## Author
 - **Abdul Mueed** – [GitHub](https://github.com/csmueed)
