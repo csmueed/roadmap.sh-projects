@@ -1,0 +1,72 @@
+*, ::after, ::before {
+    box-sizing: border-box;
+    margin: 0; padding: 0;
+}
+body {
+    min-height: 100vh;
+}
+.timeline, .clt {
+    padding: 8px 0;
+    /* border: 3px solid green; */
+    position: relative;
+    list-style: none;
+    /* left: 30%; */
+    /* max-width: max-content; */
+}
+.timeline::before {
+    content: "";
+    position: absolute;
+    top: 0; bottom: 0;
+    left: 130px;
+    width: 2px;
+    background-color: black;
+    transform: translateX(-50%);
+}
+.timeline li {
+    display: flex;
+    position: relative;
+    margin-bottom: 10px;
+}
+.timeline li::before {
+    content: "";
+    position: absolute;
+    left: 130px;
+    width: 10px;
+    height: 10px;
+    top: 4px;
+    background: black;
+    border-radius: 50%;
+    transform: translateX(-50%);
+}
+.date {
+    box-sizing: border-box;
+    width: 130px;
+}
+.text {
+    padding-left: 8px;
+}
+
+section {
+    box-sizing: border-box;
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.details {
+    width: 200px;
+    height: 30px;
+    border: transparent;
+    border-radius: 16px;
+    color: white;
+    background-color: gray;
+    padding: 4px;
+    margin-top: 8px;
+}
+.details:hover {
+    background-color: #191919;
+}
+.clt {
+    text-align: center;
+}
